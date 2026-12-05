@@ -1,0 +1,28 @@
+# 自动化框架配置示例
+# ⚠️ 请遵守目标平台的使用条款
+
+# 通用配置
+common:
+  min_delay: 0.5          # 操作间最小延迟（秒）
+  max_delay: 2.0          # 操作间最大延迟（秒）
+  max_retries: 3          # 最大重试次数
+  retry_delay: 1.0        # 重试间隔（秒）
+  poll_interval_ms: 500   # 界面监控轮询间隔（毫秒）
+
+# 抖音配置
+douyin:
+  enabled: false           # ⚠️ 默认禁用，请确认遵守平台规则后手动启用
+  browse_count: 10         # 浏览次数
+  comment_text: ""         # 评论内容
+  # 注意：自动化操作可能违反抖音用户协议
+
+# 网页配置
+web:
+  enabled: false
+  base_url: ""             # 目标网站 URL
+  browse_count: 10
+
+# 日志配置
+logging:
+  level: INFO              # DEBUG / INFO / WARNING / ERROR
+  file: "auto_framework.log"
